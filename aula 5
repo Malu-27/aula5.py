@@ -1,0 +1,72 @@
+tupla = (1, 2, 3)
+
+tupla2 = ("um", "dois", "tres", True, 4.5)
+
+print(tupla2[2]) # printar um indice da tupla
+
+print(tupla2[2 : 5]) #printa os indices entre as posições
+
+print(len(tupla)) #conta o tamanho da lista/tupla
+
+print(tupla.index(2)) #retorna a posição do indice do valor
+
+print(tupla.count(2)) #retorna a quantidade de vezes que o valor aparece
+
+"""" tupla[0]= "novo valor" 
+tupla.append(s)                    #não se utiliza em tupla, pois é imutável
+tupla.pop()
+tupla.remove(2)"""
+
+X = set()    #não armazena valores repetidos
+
+X.add(1)     #adiciona um valor ao conjunto
+X.add(2)
+X.add(x)
+
+X.add(1) #não é adicionado, pois o valor já existe
+print(X)
+
+
+dicionario= {"carro": "onix", "moto":"cpx"}
+di2 = {"chave1":123, "chave2":[12,23,33],"chave3": ["celular", "carregador", "capa"]}
+
+print(dicionario["moto"]) #printa tudo que estiver dentro de "moto"
+print(di2["chave3"][1].upper())
+
+animal = {}
+animal["ave"] = pombo
+print(animal)
+print(dicionario.keys()) #printa as chaves
+print(dicionario.values())#printa os valores das chaves
+
+#desafio1 
+
+lista = [1, 3, 2, 3, 4 , 5, 1, 5, 7, 8, 3, 4]
+
+vistos = set()
+nova_lista = []
+for item in lista:
+    if item not in vistos:
+        nova_lista.append(item)
+        vistos.add(item)
+        print(nova_lista)
+
+
+        ddd = int(input("digite um ddd"))
+
+        tabela = {
+            61:"brasilia",
+            71:"salvador",
+            11:"Sao paulo",
+            21:"rio de janeiro",
+            32:"Juiz de fora",
+            19:"campinas",
+            27:"vitoria",
+            31:"belo horizonte"
+
+        }
+
+        if ddd in tabela:
+            print(tabela[ddd])
+        else:
+            print("ddd não encontrado na tabela")
